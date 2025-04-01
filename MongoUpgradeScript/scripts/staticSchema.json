@@ -1,0 +1,29 @@
+{
+    "/admin/removeChassisType" : {
+        "id" : ["67ad97ad4b3bd79605e1be07"],
+        "label" : ["Extendable"],
+        "isActive" : [true, false]
+    },
+    "/tms/getStreetTurnLoadCounts":{
+            "status": [
+                ["AVAILABLE",
+                "PENDING",
+                "DISPATCHED",
+                "PULLCONTAINER_ARRIVED",
+                "PULLCONTAINER_DEPARTED",
+                "DELIVERLOAD_ARRIVED",
+                "DELIVERLOAD_DEPARTED",
+                "DROPCONTAINER_ARRIVED",
+                "DROPCONTAINER_DEPARTED",
+                "HOOKCONTAINER_ARRIVED",
+                "HOOKCONTAINER_DEPARTED",
+                "STOPOFF_DEPARTED",
+                "STOPOFF_ARRIVED"]
+            ],
+            "type_of_load": [
+               [ "IMPORT",
+                "EXPORT"]
+        ],
+        "isStreetTurnLoads": [false, true]
+    }
+}

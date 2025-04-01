@@ -1,0 +1,3286 @@
+{
+  "summary": {
+    "totalRequests": 11,
+    "completedRequests": 434,
+    "timestamp": "2025-04-01T11:15:44.830Z",
+    "totalSuccess": 289,
+    "totalFailures": 25
+  },
+  "routes": {
+    "/getFleetCarrier": {
+      "route": "/getFleetCarrier",
+      "roleResults": {
+        "admin": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {
+                "carrier": "65bc7aa4d8b2023598a01f1c"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "carrier": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {
+                "carrier": "65bc7aa4d8b2023598a01f1c"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "customer": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {
+                "carrier": "65bc7aa4d8b2023598a01f1c"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "fleetmanager": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {
+                "carrier": "65bc7aa4d8b2023598a01f1c"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "driver": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {
+                "carrier": "65bc7aa4d8b2023598a01f1c"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        }
+      }
+    },
+    "/carrier/getTMSChassis": {
+      "route": "/carrier/getTMSChassis",
+      "roleResults": {
+        "carrier": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "fleetmanager": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "admin": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "customer": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        }
+      }
+    },
+    "/get-load-sync-request": {
+      "route": "/get-load-sync-request",
+      "roleResults": {
+        "carrier": {
+          "success": 21,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "loadId": "6756afcac6019b1e175f33f6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "loadId": "6756afd8c6019b1e175f35a1"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "loadId": "6756afe9c6019b1e175f3748"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "loadId": "6756aff6c6019b1e175f38d6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afcac6019b1e175f33f6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afcac6019b1e175f33f6",
+                "loadId": "6756afcac6019b1e175f33f6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afcac6019b1e175f33f6",
+                "loadId": "6756afd8c6019b1e175f35a1"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afcac6019b1e175f33f6",
+                "loadId": "6756afe9c6019b1e175f3748"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afcac6019b1e175f33f6",
+                "loadId": "6756aff6c6019b1e175f38d6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afd8c6019b1e175f35a1"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afd8c6019b1e175f35a1",
+                "loadId": "6756afcac6019b1e175f33f6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afd8c6019b1e175f35a1",
+                "loadId": "6756afd8c6019b1e175f35a1"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afd8c6019b1e175f35a1",
+                "loadId": "6756afe9c6019b1e175f3748"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afd8c6019b1e175f35a1",
+                "loadId": "6756aff6c6019b1e175f38d6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afe9c6019b1e175f3748"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afe9c6019b1e175f3748",
+                "loadId": "6756afcac6019b1e175f33f6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afe9c6019b1e175f3748",
+                "loadId": "6756afd8c6019b1e175f35a1"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afe9c6019b1e175f3748",
+                "loadId": "6756afe9c6019b1e175f3748"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afe9c6019b1e175f3748",
+                "loadId": "6756aff6c6019b1e175f38d6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756aff6c6019b1e175f38d6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "fleetmanager": {
+          "success": 21,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "loadId": "6756afcac6019b1e175f33f6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "loadId": "6756afd8c6019b1e175f35a1"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "loadId": "6756afe9c6019b1e175f3748"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "loadId": "6756aff6c6019b1e175f38d6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afcac6019b1e175f33f6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afcac6019b1e175f33f6",
+                "loadId": "6756afcac6019b1e175f33f6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afcac6019b1e175f33f6",
+                "loadId": "6756afd8c6019b1e175f35a1"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afcac6019b1e175f33f6",
+                "loadId": "6756afe9c6019b1e175f3748"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afcac6019b1e175f33f6",
+                "loadId": "6756aff6c6019b1e175f38d6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afd8c6019b1e175f35a1"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afd8c6019b1e175f35a1",
+                "loadId": "6756afcac6019b1e175f33f6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afd8c6019b1e175f35a1",
+                "loadId": "6756afd8c6019b1e175f35a1"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afd8c6019b1e175f35a1",
+                "loadId": "6756afe9c6019b1e175f3748"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afd8c6019b1e175f35a1",
+                "loadId": "6756aff6c6019b1e175f38d6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afe9c6019b1e175f3748"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afe9c6019b1e175f3748",
+                "loadId": "6756afcac6019b1e175f33f6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afe9c6019b1e175f3748",
+                "loadId": "6756afd8c6019b1e175f35a1"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afe9c6019b1e175f3748",
+                "loadId": "6756afe9c6019b1e175f3748"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756afe9c6019b1e175f3748",
+                "loadId": "6756aff6c6019b1e175f38d6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "load_reference_number": "6756aff6c6019b1e175f38d6"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        }
+      }
+    },
+    "/load-charge/load-status-count": {
+      "route": "/load-charge/load-status-count",
+      "roleResults": {
+        "carrier": {
+          "success": 19,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "AVAILABLE"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "PENDING"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "DISPATCHED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "PULLCONTAINER_ARRIVED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "PULLCONTAINER_DEPARTED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "DELIVERLOAD_ARRIVED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "DELIVERLOAD_DEPARTED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "DROPCONTAINER_ARRIVED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "DROPCONTAINER_DEPARTED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "HOOKCONTAINER_ARRIVED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": []
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": [],
+                "chargeStatus": "AVAILABLE"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": [],
+                "chargeStatus": "PENDING"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": [],
+                "chargeStatus": "DISPATCHED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": [],
+                "chargeStatus": "PULLCONTAINER_ARRIVED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": [],
+                "chargeStatus": "PULLCONTAINER_DEPARTED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": [],
+                "chargeStatus": "DELIVERLOAD_ARRIVED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": [],
+                "chargeStatus": "DELIVERLOAD_DEPARTED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "fleetmanager": {
+          "success": 19,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "AVAILABLE"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "PENDING"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "DISPATCHED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "PULLCONTAINER_ARRIVED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "PULLCONTAINER_DEPARTED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "DELIVERLOAD_ARRIVED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "DELIVERLOAD_DEPARTED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "DROPCONTAINER_ARRIVED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "DROPCONTAINER_DEPARTED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "chargeStatus": "HOOKCONTAINER_ARRIVED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": []
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": [],
+                "chargeStatus": "AVAILABLE"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": [],
+                "chargeStatus": "PENDING"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": [],
+                "chargeStatus": "DISPATCHED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": [],
+                "chargeStatus": "PULLCONTAINER_ARRIVED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": [],
+                "chargeStatus": "PULLCONTAINER_DEPARTED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": [],
+                "chargeStatus": "DELIVERLOAD_ARRIVED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "subChargeIds": [],
+                "chargeStatus": "DELIVERLOAD_DEPARTED"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        }
+      }
+    },
+    "/admin/getContainerSize": {
+      "route": "/admin/getContainerSize",
+      "roleResults": {
+        "admin": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "carrier": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "fleetmanager": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "customer": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        }
+      }
+    },
+    "/user/getUserDispatcherSorting": {
+      "route": "/user/getUserDispatcherSorting",
+      "roleResults": {
+        "admin": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "carrier": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "fleetmanager": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "driver": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "customer": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        }
+      }
+    },
+    "/carrier/getTMSContainerOwner": {
+      "route": "/carrier/getTMSContainerOwner",
+      "roleResults": {
+        "carrier": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "admin": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "driver": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "fleetmanager": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        }
+      }
+    },
+    "/admin/getContainerType": {
+      "route": "/admin/getContainerType",
+      "roleResults": {
+        "admin": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "carrier": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "fleetmanager": {
+          "success": 11,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 1,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "skip": 10,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "searchTerm": null
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "limit": 0,
+                "skip": 0
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        }
+      }
+    },
+    "/user/getUserItinerarySorting": {
+      "route": "/user/getUserItinerarySorting",
+      "roleResults": {
+        "admin": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "carrier": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "fleetmanager": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "driver": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "customer": {
+          "success": 1,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        }
+      }
+    },
+    "/admin/removeChassisType": {
+      "route": "/admin/removeChassisType",
+      "roleResults": {
+        "admin": {
+          "success": 6,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "isActive": true
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "isActive": false
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "label": "Extendable"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "label": "Extendable",
+                "isActive": true
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "label": "Extendable",
+                "isActive": false
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "carrier": {
+          "success": 6,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "isActive": true
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "isActive": false
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "label": "Extendable"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "label": "Extendable",
+                "isActive": true
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "label": "Extendable",
+                "isActive": false
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "fleetmanager": {
+          "success": 6,
+          "failures": 0,
+          "tests": [
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "isActive": true
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "isActive": false
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "label": "Extendable"
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "label": "Extendable",
+                "isActive": true
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "id": "67ad97ad4b3bd79605e1be07",
+                "label": "Extendable",
+                "isActive": false
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        }
+      }
+    },
+    "/tms/getStreetTurnLoadCounts": {
+      "route": "/tms/getStreetTurnLoadCounts",
+      "roleResults": {
+        "admin": {
+          "success": 0,
+          "failures": 12,
+          "tests": [
+            {
+              "success": false,
+              "payload": {},
+              "differences": [
+                "Value mismatch at root: \"MongoServerError: $in needs an array\" vs \"Request failed with status code 400\""
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "isStreetTurnLoads": false
+              },
+              "differences": [
+                "Value mismatch at root: \"MongoServerError: $in needs an array\" vs \"connect ECONNREFUSED ::1:8081\""
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "isStreetTurnLoads": true
+              },
+              "differences": [
+                "Value mismatch at root: \"MongoServerError: $in needs an array\" vs \"connect ECONNREFUSED ::1:8081\""
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ]
+              },
+              "differences": [
+                "Error processing request: Unexpected token u in JSON at position 0"
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ],
+                "isStreetTurnLoads": false
+              },
+              "differences": [
+                "Error processing request: Unexpected token u in JSON at position 0"
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ],
+                "isStreetTurnLoads": true
+              },
+              "differences": [
+                "Error processing request: Unexpected token u in JSON at position 0"
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ]
+              },
+              "differences": [
+                "Value mismatch at root: \"MongoServerError: $in needs an array\" vs \"connect ECONNREFUSED ::1:8081\""
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "isStreetTurnLoads": false
+              },
+              "differences": [
+                "Value mismatch at root: \"MongoServerError: $in needs an array\" vs \"connect ECONNREFUSED ::1:8081\""
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "isStreetTurnLoads": true
+              },
+              "differences": [
+                "Value mismatch at root: \"MongoServerError: $in needs an array\" vs \"connect ECONNREFUSED ::1:8081\""
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ]
+              },
+              "differences": [
+                "Error processing request: Unexpected token u in JSON at position 0"
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ],
+                "isStreetTurnLoads": false
+              },
+              "differences": [
+                "Error processing request: Unexpected token u in JSON at position 0"
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ],
+                "isStreetTurnLoads": true
+              },
+              "differences": [
+                "Error processing request: Unexpected token u in JSON at position 0"
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "carrier": {
+          "success": 0,
+          "failures": 12,
+          "tests": [
+            {
+              "success": false,
+              "payload": {},
+              "differences": [
+                "Value mismatch at root: \"MongoServerError: $in needs an array\" vs \"connect ECONNREFUSED ::1:8081\""
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "isStreetTurnLoads": false
+              },
+              "differences": [
+                "Value mismatch at root: \"MongoServerError: $in needs an array\" vs \"connect ECONNREFUSED ::1:8081\""
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "isStreetTurnLoads": true
+              },
+              "differences": [
+                "Value mismatch at root: \"MongoServerError: $in needs an array\" vs \"connect ECONNREFUSED ::1:8081\""
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ]
+              },
+              "differences": [
+                "Error processing request: Unexpected token u in JSON at position 0"
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ],
+                "isStreetTurnLoads": false
+              },
+              "differences": [
+                "Error processing request: Unexpected token u in JSON at position 0"
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ],
+                "isStreetTurnLoads": true
+              },
+              "differences": [
+                "Error processing request: Unexpected token u in JSON at position 0"
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ]
+              },
+              "differences": [
+                "Value mismatch at root: \"MongoServerError: $in needs an array\" vs \"connect ECONNREFUSED ::1:8081\""
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "isStreetTurnLoads": false
+              },
+              "differences": [
+                "Value mismatch at root: \"MongoServerError: $in needs an array\" vs \"connect ECONNREFUSED ::1:8081\""
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "isStreetTurnLoads": true
+              },
+              "differences": [
+                "Value mismatch at root: \"MongoServerError: $in needs an array\" vs \"connect ECONNREFUSED ::1:8081\""
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ]
+              },
+              "differences": [
+                "Error processing request: Unexpected token u in JSON at position 0"
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ],
+                "isStreetTurnLoads": false
+              },
+              "differences": [
+                "Error processing request: Unexpected token u in JSON at position 0"
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ],
+                "isStreetTurnLoads": true
+              },
+              "differences": [
+                "Error processing request: Unexpected token u in JSON at position 0"
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        },
+        "fleetmanager": {
+          "success": 11,
+          "failures": 1,
+          "tests": [
+            {
+              "success": true,
+              "payload": {},
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "isStreetTurnLoads": false
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "isStreetTurnLoads": true
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": false,
+              "payload": {
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ]
+              },
+              "differences": [
+                "Value mismatch at root.data[0].containerOwner._id: \"67a1c151acabd71e6b7b9982\" vs \"65bc7aa4d8b2023598a01fcf\"",
+                "Value mismatch at root.data[0].containerOwner.company_name: \"Yash\" vs \"XPO\"",
+                "Value mismatch at root.data[0].containerType._id: \"65bc7aa4d8b2023598a01fee\" vs \"65bc7aa4d8b2023598a01fef\"",
+                "Value mismatch at root.data[0].containerType.name: \"ST\" vs \"OT\"",
+                "Value mismatch at root.data[0].containerSize._id: \"65bc7aa4d8b2023598a01fe7\" vs \"65bc7aa4d8b2023598a01fe9\"",
+                "Value mismatch at root.data[0].containerSize.name: \"53'\" vs \"20'\"",
+                "Value mismatch at root.data[0].IMPORT: 5 vs 1",
+                "Value mismatch at root.data[0].EXPORT: 2 vs 1",
+                "Value mismatch at root.data[1].containerOwner._id: \"65bc7aa4d8b2023598a01fcf\" vs \"67a1c151acabd71e6b7b9982\"",
+                "Value mismatch at root.data[1].containerOwner.company_name: \"XPO\" vs \"Yash\"",
+                "Value mismatch at root.data[1].containerType._id: \"65bc7aa4d8b2023598a01fef\" vs \"65bc7aa4d8b2023598a01fee\"",
+                "Value mismatch at root.data[1].containerType.name: \"OT\" vs \"ST\"",
+                "Value mismatch at root.data[1].containerSize._id: \"65bc7aa4d8b2023598a01fe9\" vs \"65bc7aa4d8b2023598a01fe7\"",
+                "Value mismatch at root.data[1].containerSize.name: \"20'\" vs \"53'\"",
+                "Value mismatch at root.data[1].IMPORT: 1 vs 5",
+                "Value mismatch at root.data[1].EXPORT: 1 vs 2"
+              ],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ],
+                "isStreetTurnLoads": false
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ],
+                "isStreetTurnLoads": true
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ]
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "isStreetTurnLoads": false
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "isStreetTurnLoads": true
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ]
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ],
+                "isStreetTurnLoads": false
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            },
+            {
+              "success": true,
+              "payload": {
+                "type_of_load": [
+                  "IMPORT",
+                  "EXPORT"
+                ],
+                "status": [
+                  "AVAILABLE",
+                  "PENDING",
+                  "DISPATCHED",
+                  "PULLCONTAINER_ARRIVED",
+                  "PULLCONTAINER_DEPARTED",
+                  "DELIVERLOAD_ARRIVED",
+                  "DELIVERLOAD_DEPARTED",
+                  "DROPCONTAINER_ARRIVED",
+                  "DROPCONTAINER_DEPARTED",
+                  "HOOKCONTAINER_ARRIVED",
+                  "HOOKCONTAINER_DEPARTED",
+                  "STOPOFF_DEPARTED",
+                  "STOPOFF_ARRIVED"
+                ],
+                "isStreetTurnLoads": true
+              },
+              "differences": [],
+              "timestamp": "2025-04-01T11:15:44.830Z"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+[
+    "GET//getFleetCarrier",
+    "GET//carrier/getTMSChassis",
+    "GET//get-load-sync-request",
+    "POST//load-charge/load-status-count",
+    "GET//admin/getContainerSize",
+    "GET//user/getUserDispatcherSorting",
+    "GET//carrier/getTMSContainerOwner",
+    "GET//admin/getContainerType",
+    "GET//user/getUserItinerarySorting",
+    "POST//admin/removeChassisType",
+    "POST//tms/getStreetTurnLoadCounts"
+]
