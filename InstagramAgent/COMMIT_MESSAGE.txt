@@ -1,0 +1,39 @@
+feat: Complete Instagram posting functionality with reels, compliance, and UI improvements
+
+Major Features:
+- Post Now functionality for immediate posting
+- Full reel/video support with processing polling
+- Instagram posts viewer (fetch from Instagram API)
+- Video playback directly in UI
+- Account filtering and view modes
+- Real-time status updates
+
+Compliance & Security:
+- Instagram-compliant rate limiting (1 post/hour, 10 posts/day)
+- Development mode for testing with relaxed limits
+- Enhanced token decryption/encryption
+- Automatic account pausing on limit violations
+- Comprehensive compliance guardrails
+
+Bug Fixes:
+- Fixed token decryption issues
+- Fixed video/reel thumbnail display
+- Fixed status polling and UI updates
+- Fixed token expiration validation
+- Fixed account filtering
+
+UI/UX Improvements:
+- Account filter dropdown
+- View mode toggle (Scheduled vs Instagram Posts)
+- Video play button with inline playback
+- Account badges on content cards
+- Enhanced error messages
+- Real-time status polling
+
+Documentation:
+- Added comprehensive deployment guide
+- Added compliance documentation
+- Added development mode guide
+- Added reel testing guides
+- Updated changelog
+
